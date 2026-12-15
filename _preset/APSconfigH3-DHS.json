@@ -362,7 +362,7 @@
                 "DevicePATH": "/dev/video1",
                 "DeviceWidth": 640,
                 "EnableDMAPassThrough": false,
-                "MaxBufferSize": 2,
+                "MaxBufferSize": 4,
                 "enable": true,
                 "subdev": [
                     {
