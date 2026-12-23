@@ -321,7 +321,7 @@
     "CommonConfig": {
         "APM_STATUS_LED": "",
         "BroadcastInterfaces": [
-            "wlan0"
+            "wbc0"
         ],
         "COM_APMTelCastEnable": false,
         "COM_BroadCastBitRate": 0,
